@@ -1,0 +1,6 @@
+src.scraper 2026-12-01 23:04:18,404 INFO Opening page: https://store.steampowered.com/search
+src.scraper 2026-12-01 23:04:24,224 INFO Scroll: 1, Games count: 50
+src.scraper 2026-12-01 23:04:24,768 INFO Scroll: 2, Games count: 100
+src.scraper 2026-12-01 23:04:25,822 INFO Scroll: 3, Games count: 150
+src.scraper 2026-12-01 23:04:26,386 INFO Scroll: 4, Games count: 200
+src.scraper 2026-12-01 23:04:31,990 INFO Chrome driver closed
