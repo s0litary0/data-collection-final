@@ -1,0 +1,28 @@
+src.cleaner 2026-12-02 00:13:07,932 INFO Reading file: /Users/sultan/Documents/KBTU/2026-2027/Data Collection and Preparation/data-collection-final/data/games.json
+src.cleaner 2026-12-02 00:13:07,938 INFO Raw rows: 200
+src.cleaner 2026-12-02 00:13:07,943 INFO Removed 0 duplicates
+src.cleaner 2026-12-02 00:13:07,968 INFO Clean rows: 200, (missing release_date: 0, missing reviews: 4)
+src.cleaner 2026-12-02 00:13:12,293 INFO Reading file: /Users/sultan/Documents/KBTU/2026-2027/Data Collection and Preparation/data-collection-final/data/games.json
+src.cleaner 2026-12-02 00:13:12,296 INFO Raw rows: 200
+src.cleaner 2026-12-02 00:13:12,297 INFO Removed 0 duplicates
+src.cleaner 2026-12-02 00:13:12,323 INFO Clean rows: 200, (missing release_date: 0, missing reviews: 4)
+src.cleaner 2026-12-02 00:13:44,169 INFO Reading file: /Users/sultan/Documents/KBTU/2026-2027/Data Collection and Preparation/data-collection-final/data/games.json
+src.cleaner 2026-12-02 00:13:44,176 INFO Raw rows: 200
+src.cleaner 2026-12-02 00:13:44,181 INFO Removed 0 duplicates
+src.cleaner 2026-12-02 00:13:44,206 INFO Clean rows: 200, (missing release_date: 0, missing reviews: 4)
+src.cleaner 2026-12-02 00:14:10,453 INFO Reading file: /Users/sultan/Documents/KBTU/2026-2027/Data Collection and Preparation/data-collection-final/data/games.json
+src.cleaner 2026-12-02 00:14:10,461 INFO Raw rows: 200
+src.cleaner 2026-12-02 00:14:10,466 INFO Removed 0 duplicates
+src.cleaner 2026-12-02 00:14:10,489 INFO Clean rows: 200, (missing release_date: 0, missing reviews: 4)
+src.cleaner 2026-12-02 00:15:30,235 INFO Reading file: /Users/sultan/Documents/KBTU/2026-2027/Data Collection and Preparation/data-collection-final/data/games.json
+src.cleaner 2026-12-02 00:15:30,241 INFO Raw rows: 200
+src.cleaner 2026-12-02 00:15:30,245 INFO Removed 0 duplicates
+src.cleaner 2026-12-02 00:15:30,271 INFO Clean rows: 200, (missing release_date: 0, missing reviews: 4)
+src.cleaner 2026-12-02 00:16:12,163 INFO Reading file: /Users/sultan/Documents/KBTU/2026-2027/Data Collection and Preparation/data-collection-final/data/games.json
+src.cleaner 2026-12-02 00:16:12,170 INFO Raw rows: 200
+src.cleaner 2026-12-02 00:16:12,179 INFO Removed 0 duplicates
+src.cleaner 2026-12-02 00:16:12,204 INFO Clean rows: 200, (missing release_date: 0, missing reviews: 4)
+src.cleaner 2026-12-02 00:17:11,932 INFO Reading file: /Users/sultan/Documents/KBTU/2026-2027/Data Collection and Preparation/data-collection-final/data/games.json
+src.cleaner 2026-12-02 00:17:11,940 INFO Raw rows: 200
+src.cleaner 2026-12-02 00:17:11,945 INFO Removed 0 duplicates
+src.cleaner 2026-12-02 00:17:11,970 INFO Clean rows: 200, (missing release_date: 0, missing reviews: 4)

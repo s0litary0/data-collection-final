@@ -17,7 +17,7 @@ def get_logger(name: str) -> logging.Logger:
     if not logger.handlers:
         logger.setLevel(logging.INFO)
 
-        handler = logging.FileHandler(LOG_DIR / f"{name}.log", mode="w")
+        handler = logging.FileHandler(LOG_DIR / f"{name}.log", mode="a")
         formatter = logging.Formatter("%(name)s %(asctime)s %(levelname)s %(message)s")
         handler.setFormatter(formatter)
         logger.addHandler(handler)

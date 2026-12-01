@@ -14,6 +14,8 @@ from selenium.webdriver.support import expected_conditions as EC
 from .conf import get_logger, DATA_DIR, SEARCH_URL
 
 
+logger = get_logger(__name__)
+
 TIMEOUT = 10  # 10 seconds
 LIST_ELEMENT_ID = "search_resultsRows"
 GAME_ELEMENT_LINK_CLASS = "search_result_row"
@@ -23,6 +25,7 @@ RELEASE_DATE_CSS_SELECTOR = "div.search_released"
 ORIGINAL_PRICE_CSS_SELECTOR = "div.discount_original_price"
 FINAL_PRICE_CSS_SELECTOR = "div.discount_final_price"
 DISCOUNT_PCT_CSS_SELECTOR = "div.discount_pct"
+IMAGE_URL_CSS_SELECTOR = "div.search_capsule img"
 
 
 def make_driver() -> WebDriver:
@@ -72,6 +75,7 @@ def collect_records(driver: WebDriver) -> list[dict[str, Any]]:
                 "final_price": get_text(row, FINAL_PRICE_CSS_SELECTOR),
                 "discount_pct": get_text(row, DISCOUNT_PCT_CSS_SELECTOR),
                 "review_tooltip": get_review_tooltip(row),
+                "image_url": row.find_element(by=By.CSS_SELECTOR, value=IMAGE_URL_CSS_SELECTOR).get_attribute("src"),
                 "url": row.get_attribute("href"),
             }
         )
@@ -81,9 +85,9 @@ def collect_records(driver: WebDriver) -> list[dict[str, Any]]:
 def scrape(target: int = 200, max_scrolls: int = 10):
     """Scraping entry function"""
 
-    logger = get_logger(__name__)
-
     driver = make_driver()
+
+    records = []
 
     try:
         logger.info(f"Opening page: {SEARCH_URL}")
