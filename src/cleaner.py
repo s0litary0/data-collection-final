@@ -83,9 +83,6 @@ def parse_release_date(value: str | None) -> Any:
             value = value.replace(month, number)
             break
 
-    print(value)
-    print(pd.to_datetime(value, errors="coerce", format=r"%d %m %Y"))
-
     return pd.to_datetime(value, errors="coerce", format=r"%d %m %Y")
 
 
@@ -95,6 +92,8 @@ def clean(raw_path: Path) -> pd.DataFrame:
 
     df = pd.read_json(raw_path)
     logger.info(f"Raw rows: {len(df)}")
+    if len(df) == 0: 
+        return df
 
     # app_id type
     df["app_id"] = pd.to_numeric(df["app_id"], errors="coerce")

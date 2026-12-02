@@ -1,0 +1,23 @@
+src.scraper 2026-12-02 11:27:06,892 INFO Opening page: https://store.steampowered.com/search
+src.scraper 2026-12-02 11:27:09,168 INFO Scroll: 1, Games count: 50
+src.scraper 2026-12-02 11:27:09,695 INFO Scroll: 2, Games count: 100
+src.scraper 2026-12-02 11:27:10,221 INFO Scroll: 3, Games count: 150
+src.scraper 2026-12-02 11:27:10,773 INFO Scroll: 4, Games count: 200
+src.scraper 2026-12-02 11:27:11,521 INFO Chrome driver closed
+src.scraper 2026-12-02 11:28:51,002 INFO Opening page: https://store.steampowered.com/search
+src.scraper 2026-12-02 11:28:52,910 INFO Scroll: 1, Games count: 50
+src.scraper 2026-12-02 11:28:53,962 INFO Scroll: 2, Games count: 100
+src.scraper 2026-12-02 11:28:55,022 INFO Scroll: 3, Games count: 150
+src.scraper 2026-12-02 11:28:56,083 INFO Scroll: 4, Games count: 200
+src.scraper 2026-12-02 11:28:56,597 INFO Chrome driver closed
+src.scraper 2026-12-02 11:41:38,513 INFO Opening page: https://store.steampowered.com/search
+src.scraper 2026-12-02 11:41:40,497 INFO Scroll: 1, New games collected: 0
+src.scraper 2026-12-02 11:41:41,734 INFO Scroll: 2, New games collected: 0
+src.scraper 2026-12-02 11:41:43,004 INFO Scroll: 3, New games collected: 0
+src.scraper 2026-12-02 11:41:44,377 INFO Scroll: 4, New games collected: 0
+src.scraper 2026-12-02 11:41:47,415 INFO Scroll: 5, New games collected: 45
+src.scraper 2026-12-02 11:41:50,651 INFO Scroll: 6, New games collected: 92
+src.scraper 2026-12-02 11:41:54,001 INFO Scroll: 7, New games collected: 142
+src.scraper 2026-12-02 11:41:57,463 INFO Scroll: 8, New games collected: 192
+src.scraper 2026-12-02 11:42:01,003 INFO Scroll: 9, New games collected: 242
+src.scraper 2026-12-02 11:42:01,163 INFO Chrome driver closed

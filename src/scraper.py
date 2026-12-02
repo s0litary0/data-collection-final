@@ -59,13 +59,20 @@ def get_review_tooltip(row: WebElement) -> str | None:
     return review.get_attribute("data-tooltip-html")
 
 
-def collect_records(driver: WebDriver) -> list[dict[str, Any]]:
+def collect_records(driver: WebDriver, seen_ids: set[str]) -> list[dict[str, Any]]:
     """Collect game records"""
 
     rows = driver.find_elements(by=By.CLASS_NAME, value=GAME_ELEMENT_LINK_CLASS)
 
     records = []
     for row in rows:
+
+        app_id = row.get_attribute("data-ds-appid")
+        if not app_id:
+            continue
+        if app_id in seen_ids:
+            continue
+
         records.append(
             {
                 "app_id": row.get_attribute("data-ds-appid"),
@@ -79,11 +86,16 @@ def collect_records(driver: WebDriver) -> list[dict[str, Any]]:
                 "url": row.get_attribute("href"),
             }
         )
+        seen_ids.add(app_id)
+
     return records
 
 
-def scrape(target: int = 200, max_scrolls: int = 10):
+def scrape(target: int = 200, max_scrolls: int = 10, existing_app_ids: set[str] | None = None):
     """Scraping entry function"""
+
+    existing_app_ids = existing_app_ids or set()
+    seen_ids = set(existing_app_ids)
 
     driver = make_driver()
 
@@ -98,28 +110,33 @@ def scrape(target: int = 200, max_scrolls: int = 10):
         )
 
         for scroll in range(1, max_scrolls + 1):
-            games_count = len(
-                games_list.find_elements(
-                    by=By.CLASS_NAME, value=GAME_ELEMENT_LINK_CLASS
-                )
+            rows = games_list.find_elements(
+                by=By.CLASS_NAME, value=GAME_ELEMENT_LINK_CLASS
             )
-            logger.info(f"Scroll: {scroll}, Games count: {games_count}")
-            if games_count >= target:
+
+            previous_count = len(rows)
+
+            new_records = collect_records(driver=driver, seen_ids=seen_ids)
+            records.extend(new_records)
+            
+            logger.info(f"Scroll: {scroll}, New games collected: {len(records)}")
+            
+            if len(records) >= target:
+                records = records[:target]
                 break
 
             driver.execute_script("window.scrollTo(0, document.body.scrollHeight);")
 
             try:
                 WebDriverWait(driver, TIMEOUT).until(
-                    lambda d: (
-                        len(d.find_elements(By.CLASS_NAME, GAME_ELEMENT_LINK_CLASS))
-                        > games_count
+                    lambda _: (
+                        len(games_list.find_elements(By.CLASS_NAME, GAME_ELEMENT_LINK_CLASS))
+                        > previous_count
                     )
                 )
+                time.sleep(0.5) # additional waiting time per scroll
             except TimeoutException:
                 pass
-
-        records = collect_records(driver=driver)
 
     finally:
         driver.quit()

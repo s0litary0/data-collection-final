@@ -26,3 +26,21 @@ src.cleaner 2026-12-02 00:17:11,932 INFO Reading file: /Users/sultan/Documents/K
 src.cleaner 2026-12-02 00:17:11,940 INFO Raw rows: 200
 src.cleaner 2026-12-02 00:17:11,945 INFO Removed 0 duplicates
 src.cleaner 2026-12-02 00:17:11,970 INFO Clean rows: 200, (missing release_date: 0, missing reviews: 4)
+src.cleaner 2026-12-02 11:06:08,438 INFO Reading file: /Users/sultan/Documents/KBTU/2026-2027/Data Collection and Preparation/data-collection-final/data/games.json
+src.cleaner 2026-12-02 11:06:08,447 INFO Raw rows: 200
+src.cleaner 2026-12-02 11:06:08,451 INFO Removed 0 duplicates
+src.cleaner 2026-12-02 11:06:08,484 INFO Clean rows: 200, (missing release_date: 0, missing reviews: 4)
+src.cleaner 2026-12-02 11:06:54,140 INFO Reading file: /Users/sultan/Documents/KBTU/2026-2027/Data Collection and Preparation/data-collection-final/data/games.json
+src.cleaner 2026-12-02 11:06:54,145 INFO Raw rows: 200
+src.cleaner 2026-12-02 11:06:54,148 INFO Removed 0 duplicates
+src.cleaner 2026-12-02 11:06:54,169 INFO Clean rows: 200, (missing release_date: 0, missing reviews: 4)
+src.cleaner 2026-12-02 11:27:11,523 INFO Reading file: /Users/sultan/Documents/KBTU/2026-2027/Data Collection and Preparation/data-collection-final/data/games.json
+src.cleaner 2026-12-02 11:27:11,531 INFO Raw rows: 8
+src.cleaner 2026-12-02 11:27:11,535 INFO Removed 0 duplicates
+src.cleaner 2026-12-02 11:27:11,540 INFO Clean rows: 8, (missing release_date: 0, missing reviews: 0)
+src.cleaner 2026-12-02 11:28:56,598 INFO Reading file: /Users/sultan/Documents/KBTU/2026-2027/Data Collection and Preparation/data-collection-final/data/games.json
+src.cleaner 2026-12-02 11:28:56,599 INFO Raw rows: 0
+src.cleaner 2026-12-02 11:42:01,165 INFO Reading file: /Users/sultan/Documents/KBTU/2026-2027/Data Collection and Preparation/data-collection-final/data/games.json
+src.cleaner 2026-12-02 11:42:01,173 INFO Raw rows: 200
+src.cleaner 2026-12-02 11:42:01,178 INFO Removed 0 duplicates
+src.cleaner 2026-12-02 11:42:01,190 INFO Clean rows: 200, (missing release_date: 0, missing reviews: 1)
