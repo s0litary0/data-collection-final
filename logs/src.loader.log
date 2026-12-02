@@ -1,3 +1,4 @@
 src.loader 2026-12-02 11:06:54,233 INFO Loaded 200 rows this run; table steam_games now has 200 rows
 src.loader 2026-12-02 11:27:11,549 INFO Loaded 8 rows this run; table steam_games now has 208 rows
 src.loader 2026-12-02 11:42:01,235 INFO Loaded 200 rows this run; table steam_games now has 408 rows
+src.loader 2026-12-02 12:32:46,726 INFO Loaded 199 rows this run; table steam_games now has 607 rows

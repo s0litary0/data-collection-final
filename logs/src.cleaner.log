@@ -44,3 +44,11 @@ src.cleaner 2026-12-02 11:42:01,165 INFO Reading file: /Users/sultan/Documents/K
 src.cleaner 2026-12-02 11:42:01,173 INFO Raw rows: 200
 src.cleaner 2026-12-02 11:42:01,178 INFO Removed 0 duplicates
 src.cleaner 2026-12-02 11:42:01,190 INFO Clean rows: 200, (missing release_date: 0, missing reviews: 1)
+src.cleaner 2026-12-02 12:32:46,607 INFO Reading file: /Users/sultan/Documents/KBTU/2026-2027/Data Collection and Preparation/data-collection-final/data/games.json
+src.cleaner 2026-12-02 12:32:46,616 INFO Raw rows: 200
+src.cleaner 2026-12-02 12:32:46,619 INFO Removed 0 duplicates
+src.cleaner 2026-12-02 12:32:46,635 INFO Clean rows: 199, (missing release_date: 0, missing reviews: 0)
+src.cleaner 2026-12-02 12:51:47,831 INFO Reading file: /Users/sultan/Documents/KBTU/2026-2027/Data Collection and Preparation/data-collection-final/data/games.json
+src.cleaner 2026-12-02 12:51:47,835 INFO Raw rows: 200
+src.cleaner 2026-12-02 12:51:47,836 INFO Removed 0 duplicates
+src.cleaner 2026-12-02 12:51:47,846 INFO Clean rows: 198, (missing release_date: 1, missing reviews: 1)

@@ -1,0 +1,7 @@
+unusual_prefix_70d6048c8d3ad7a785f7893086e010cefdf099cb_airflow_dag 2026-12-02 12:30:47,891 INFO Existing games in DB: 408
+unusual_prefix_70d6048c8d3ad7a785f7893086e010cefdf099cb_airflow_dag 2026-12-02 12:32:20,814 INFO SCRAPE DONE
+unusual_prefix_70d6048c8d3ad7a785f7893086e010cefdf099cb_airflow_dag 2026-12-02 12:32:46,636 INFO CLEAN DONE: 199 rows
+unusual_prefix_70d6048c8d3ad7a785f7893086e010cefdf099cb_airflow_dag 2026-12-02 12:32:46,727 INFO LOAD DONE: 607 total rows in db
+unusual_prefix_70d6048c8d3ad7a785f7893086e010cefdf099cb_airflow_dag 2026-12-02 12:50:44,864 INFO Existing games in DB: 607
+unusual_prefix_70d6048c8d3ad7a785f7893086e010cefdf099cb_airflow_dag 2026-12-02 12:51:45,109 INFO SCRAPE DONE
+unusual_prefix_70d6048c8d3ad7a785f7893086e010cefdf099cb_airflow_dag 2026-12-02 12:51:47,846 INFO CLEAN DONE: 198 rows
